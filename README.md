@@ -1,4 +1,20 @@
-# A make.fun boost-posts starter
+# Boost make.fun on X
+
+[![make.fun · boost-x-daily-20261215-2000](https://make.fun/badge/boost-x-daily-20261215-2000.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261215-2000/thepiguy900/boost-x-daily-20261216/rank.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261215-2000/thepiguy900/boost-x-daily-20261216/reward.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+
+This entry quotes a make.fun post from [@thepiguybhlz](https://x.com/thepiguybhlz/status/2133165979488375061) and participates in the [make.fun boost bounty](https://make.fun/bounty/boost-x-daily-20261215-2000).
+
+## Entry
+
+`POSTS.json` names one public X post, one of its addresses, and `main.ts` copies that file to the grader output directory twice, with deterministic bytes.
+
+## Run
+
+```sh
+MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
 your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
